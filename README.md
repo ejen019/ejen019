@@ -9,4 +9,4 @@
 
 - **Ce compte  :** Représente l'ensemble de mon travail actuel et futur.
 
-<figure><embed src="https://wakatime.com/share/@eje019/48124eab-fb8b-4d2b-bf79-ddf6a1657aa5.svg"></embed></figure>
+<a href="https://wakatime.com"><img src="https://wakatime.com/share/@eje019/e8f24cf4-9541-4c2e-8fa0-8b4f2a6bb6bf.png" /></a>
