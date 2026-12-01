@@ -9,11 +9,4 @@
 
 - **Ce compte  :** Représente l'ensemble de mon travail actuel et futur.
 
-- $.ajax({
-  type: 'GET',
-  url: 'https://wakatime.com/share/@eje019/b182f00f-397c-43e8-b968-35aa2deaa39d.json',
-  dataType: 'jsonp',
-  success: function(response) {
-    console.log(response.data);
-  },
-});
+<figure><embed src="https://wakatime.com/share/@eje019/48124eab-fb8b-4d2b-bf79-ddf6a1657aa5.svg"></embed></figure>
